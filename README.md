@@ -14,4 +14,4 @@ python main.py ws-test wss://example.com/ws
 Helps diagnose issues in corporate networks (proxies like SkyHigh, etc.)
 
 ## License
-MIT
+GNU General Public License v3.0
