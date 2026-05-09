@@ -47,8 +47,10 @@ def test_websocket(url):
 
         # Send a ping (optional)
         try:
-            ws.send("ping")
+            ws.ping()
             print("[WS] Sent ping")
+            ws.send("hello")
+            print("[WS] Sent message")
         except Exception:
             pass
 
