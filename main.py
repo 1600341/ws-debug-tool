@@ -7,8 +7,10 @@ try:
     import websocket
 except ImportError:
     print("Installing dependency: websocket-client...")
-    import os
-    os.system("pip install websocket-client")
+    #import os
+    #os.system("pip install websocket-client")
+    import subprocess, sys
+    subprocess.check_call([sys.executable, "-m", "pip", "install", "websocket-client"])
     import websocket
 
 
@@ -47,8 +49,10 @@ def test_websocket(url):
 
         # Send a ping (optional)
         try:
-            ws.send("ping")
+            ws.ping()
             print("[WS] Sent ping")
+            ws.send("hello")
+            print("[WS] Sent message")
         except Exception:
             pass
 
