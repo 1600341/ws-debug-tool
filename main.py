@@ -7,8 +7,10 @@ try:
     import websocket
 except ImportError:
     print("Installing dependency: websocket-client...")
-    import os
-    os.system("pip install websocket-client")
+    #import os
+    #os.system("pip install websocket-client")
+    import subprocess, sys
+    subprocess.check_call([sys.executable, "-m", "pip", "install", "websocket-client"])
     import websocket
 
 
