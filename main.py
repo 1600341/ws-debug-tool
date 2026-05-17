@@ -32,9 +32,11 @@ def test_http(host):
         conn.request("GET", "/")
         res = conn.getresponse()
         print(f"[HTTP] {res.status} {res.reason}")
-        conn.close()
+        #conn.close()
     except Exception as e:
         print(f"[HTTP] FAIL -> {e}")
+    finally:
+        conn.close()
 
 
 def test_websocket(url):
